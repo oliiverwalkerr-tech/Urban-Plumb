@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Urban Plumb — Request a Quote or Emergency Service</title>
+    <meta name="description" content="Contact Urban Plumb for plumbing quotes and emergency service in Singapore. 24/7 emergency line, online quotes, licensed professional response.">
+    <link rel="canonical" href="/contact.html">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "PlumbingService",
+        "name": "Urban Plumb",
+        "email": "contact@urbanplumb.sg",
+        "telephone": "+65 6123 4567",
+        "serviceArea": "Singapore",
+        "url": "/",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "SG"
+        }
+    }
+    </script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav-container">
+            <div class="nav-brand">
+                <h1 class="brand-name">Urban Plumb</h1>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <section class="page-hero">
+            <div class="hero-container">
+                <h1 class="page-title">Contact Urban Plumb</h1>
+                <p class="page-subtitle">Professional response for quotes and emergencies</p>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="content-container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <p>For fast, licensed plumbing help across Singapore, contact Urban Plumb. For emergencies call our 24/7 line or use the form below. Our team will respond promptly.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <h3>Business Hours</h3>
+                                <p>Mon–Sat: 7:30am–8:00pm<br>Emergency: 24/7</p>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <h3>Email</h3>
+                                <div class="email-container">
+                                    <a href="mailto:contact@urbanplumb.sg" class="email-link">contact@urbanplumb.sg</a>
+                                    <button class="copy-email" title="Copy email address" aria-label="Copy email address to clipboard">Copy</button>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-item">
+                                <h3>Phone</h3>
+                                <a href="tel:+6561234567" class="phone-link">+65 6123 4567</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="tel" id="phone" name="phone">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="serviceType">Service Type</label>
+                                <select id="serviceType" name="serviceType" required>
+                                    <option value="">Select service type</option>
+                                    <option value="Installation">Installation</option>
+                                    <option value="Repair">Repair</option>
+                                    <option value="Water Heater">Water Heater</option>
+                                    <option value="Bidet">Bidet</option>
+                                    <option value="Emergency">Emergency</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="preferredTime">Preferred Date/Time</label>
+                                <input type="text" id="preferredTime" name="preferredTime" placeholder="e.g., Monday morning, ASAP">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Describe your plumbing needs..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="submit-button">Send Message</button>
+                        </form>
+
+                        <div class="form-success" id="formSuccess" style="display: none;">
+                            <h3>Message Sent Successfully!</h3>
+                            <p>We've received your inquiry and will respond within 24 hours. For urgent matters, please call our 24/7 emergency line.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="privacy-notice">
+                    <p><small>We only use your details to respond to your enquiry and will not share them with third parties.</small></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <p>&copy; 2025 Urban Plumb — Licensed plumbing solutions for Singapore • contact@urbanplumb.sg</p>
+            </div>
+            <nav class="footer-nav">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
